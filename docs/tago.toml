@@ -1,0 +1,10 @@
+title       = "lwn"
+baseURL     = "https://lwn-cli.tamnd.com/"
+description = "Browse LWN.net Linux and kernel news"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/lwn-cli"
